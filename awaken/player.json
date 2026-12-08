@@ -2,7 +2,7 @@
   "login": "halobiron",
   "level": 12,
   "overall": "S",
-  "overallPercentile": 0.9724362116549624,
+  "overallPercentile": 0.9719776966307049,
   "layout": "default",
   "class": {
     "name": "Grand Magus",
@@ -31,9 +31,9 @@
     },
     {
       "code": "VIT",
-      "value": 15,
-      "rank": "SS",
-      "percentile": 0.9812036646741934
+      "value": 14,
+      "rank": "S",
+      "percentile": 0.9762310688639344
     },
     {
       "code": "LUK",
@@ -48,7 +48,15 @@
       "percentile": 0.8533054213093526
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "kind": "stat",
+      "subject": "VIT",
+      "from": "SS",
+      "to": "S",
+      "at": "2026-12-08T05:40:27.305Z"
+    }
+  ],
   "achievements": [
     {
       "id": "pull-shark",
@@ -178,6 +186,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-07",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-06",
         "cleared": 0,
@@ -427,5 +440,5 @@
       "two-repos"
     ]
   },
-  "syncedAt": "2026-12-06T23:19:05.721Z"
+  "syncedAt": "2026-12-08T05:40:27.305Z"
 }
