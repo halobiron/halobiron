@@ -2,7 +2,7 @@
   "login": "halobiron",
   "level": 12,
   "overall": "S",
-  "overallPercentile": 0.9719776966307049,
+  "overallPercentile": 0.971409127220176,
   "layout": "default",
   "class": {
     "name": "Grand Magus",
@@ -13,9 +13,9 @@
   "stats": [
     {
       "code": "STR",
-      "value": 1014,
+      "value": 1001,
       "rank": "S",
-      "percentile": 0.9747202130289767
+      "percentile": 0.9742202563903956
     },
     {
       "code": "AGI",
@@ -31,9 +31,9 @@
     },
     {
       "code": "VIT",
-      "value": 14,
+      "value": 13,
       "rank": "S",
-      "percentile": 0.9762310688639344
+      "percentile": 0.9697425344997549
     },
     {
       "code": "LUK",
@@ -68,7 +68,7 @@
     {
       "id": "relentless",
       "tier": 2,
-      "value": 1014
+      "value": 1001
     },
     {
       "id": "unbroken",
@@ -77,8 +77,8 @@
     },
     {
       "id": "night-owl",
-      "tier": 1,
-      "value": 20
+      "tier": 0,
+      "value": 18
     },
     {
       "id": "early-bird",
@@ -88,12 +88,12 @@
     {
       "id": "weekend-warrior",
       "tier": 2,
-      "value": 30
+      "value": 31
     },
     {
       "id": "gate-opener",
       "tier": 1,
-      "value": 13
+      "value": 12
     },
     {
       "id": "raider",
@@ -143,7 +143,7 @@
     {
       "id": "diligent",
       "tier": 1,
-      "value": 103
+      "value": 102
     },
     {
       "id": "daily-grinder",
@@ -178,6 +178,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-22",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-21",
         "cleared": 0,
@@ -472,11 +477,6 @@
         "date": "2026-10-23",
         "cleared": 1,
         "total": 3
-      },
-      {
-        "date": "2026-10-22",
-        "cleared": 2,
-        "total": 3
       }
     ],
     "perfectDays": 12,
@@ -502,5 +502,5 @@
       "two-repos"
     ]
   },
-  "syncedAt": "2026-12-21T23:33:10.889Z"
+  "syncedAt": "2026-12-22T21:55:39.886Z"
 }
